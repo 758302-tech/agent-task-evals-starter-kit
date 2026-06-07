@@ -48,3 +48,5 @@ The paid full pack adds four ready-to-adapt suites:
 - Browser automation safety suite.
 
 It also includes eval-design checklists, failure-review routines, rubric templates, and prompts for expanding your own cases.
+
+Full pack: https://boltonmejia.gumroad.com/l/llfxeo

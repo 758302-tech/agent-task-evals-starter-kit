@@ -10,7 +10,7 @@ Offline starter kit for turning AI agent tasks into repeatable eval run sheets, 
 
 ## Website
 
-Use the Gumroad or Payhip full-pack URL after publishing.
+https://boltonmejia.gumroad.com/l/llfxeo
 
 ## Topics
 
